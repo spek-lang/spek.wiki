@@ -1,0 +1,3 @@
+Spek is a static-typed general purpose programming language being designed to build scalable and fault-tolerant applications by leveraging the .NET framework. The language has been heavily derived and inspired by both C# and [Axum](http://en.wikipedia.org/wiki/Axum_(programming_language)), and uses the [actor](http://en.wikipedia.org/wiki/Actor_model) concurrency model.
+
+Development of the language is slowly ongoing, but is a side-project to learn more about the underlying pieces of the CLR and the general concepts of implementing programming languages.
